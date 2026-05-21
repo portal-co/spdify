@@ -1,0 +1,7 @@
+[workspace]
+members = []
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+description = "Make your sites speedy, and protect against scrapers or other load inducers"
